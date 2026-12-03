@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>K. S. School of Engineering & Management - Header</title>
+  <!-- Google Fonts matching the geometric/rounded style in the image -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .college-header {
+      width: 100%;
+      background-color: #ffffff;
+      border-bottom: 1px solid #d0d0d0;
+      padding: 8px 24px 6px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* Left Emblem + KSSEM Badge Block */
+    .logo-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex-shrink: 0;
+      margin-right: 16px;
+      width: 135px;
+    }
+
+    .logo-emblem {
+      width: 112px;
+      height: 112px;
+      display: block;
+    }
+
+    .kssem-box {
+      width: 132px;
+      margin-top: 2px;
+      border: 1.5px solid #2b2a70;
+      background: #ffffff;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .kssem-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 24px;
+      line-height: 1.05;
+      color: #262262;
+      letter-spacing: 0.5px;
+      padding: 1px 2px;
+    }
+
+    .kssem-sub {
+      background-color: #c81d25;
+      color: #ffffff;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 5.5px;
+      letter-spacing: 0.15px;
+      padding: 2px 1px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    /* Right / Center Text Block */
+    .header-content {
+      flex: 1;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .trust-name {
+      color: #8b0000;
+      font-size: 16.5px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+      line-height: 1.25;
+      margin-bottom: 2px;
+    }
+
+    .college-name {
+      color: #0b2d5b;
+      font-size: 37px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      line-height: 1.15;
+      margin: 2px 0 6px 0;
+      text-transform: uppercase;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      color: #111111;
+      font-size: 14.5px;
+      font-weight: 600;
+      line-height: 1.3;
+      margin-bottom: 3px;
+    }
+
+    .icon-pin,
+    .icon-phone {
+      width: 14px;
+      height: 14px;
+      fill: #1b3664;
+      vertical-align: middle;
+      margin-right: 2px;
+    }
+
+    .affiliation-text {
+      color: #8b0000;
+      font-size: 14.5px;
+      font-weight: 600;
+      line-height: 1.3;
+      margin-bottom: 2px;
+    }
+
+    .accreditation-text {
+      color: #8b0000;
+      font-size: 14.5px;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    /* Responsive adjustments for smaller screens */
+    @media (max-width: 1100px) {
+      .college-name {
+        font-size: 26px;
+      }
+      .trust-name, .contact-row, .affiliation-text, .accreditation-text {
+        font-size: 12.5px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .college-header {
+        flex-direction: column;
+        padding: 12px;
+      }
+      .logo-section {
+        margin-right: 0;
+        margin-bottom: 10px;
+      }
+      .college-name {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="college-header">
+    <!-- Left Logo & KSSEM Badge (Replace SVG with your actual <img> if you have the PNG file) -->
+    <div class="logo-section">
+      <svg class="logo-emblem" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <path id="topArc" d="M 30,100 A 70,70 0 1,1 170,100" />
+          <path id="bottomArc" d="M 45,125 A 62,62 0 0,0 155,125" />
+          <radialGradient id="innerGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#f5e6b3" />
+            <stop offset="65%" stop-color="#9ca6c9" />
+            <stop offset="100%" stop-color="#4e5b94" />
+          </radialGradient>
+        </defs>
+
+        <!-- Outer Gold Border -->
+        <circle cx="100" cy="100" r="96" fill="#d4af37" stroke="#7a6012" stroke-width="2"/>
+        <!-- Navy Blue Ring -->
+        <circle cx="100" cy="100" r="90" fill="#232968" />
+        <!-- Inner Gold Ring -->
+        <circle cx="100" cy="100" r="65" fill="url(#innerGlow)" stroke="#e5c158" stroke-width="3"/>
+
+        <!-- Curved Top Ring Text -->
+        <text fill="#f7d560" font-family="Montserrat, sans-serif" font-size="13.5" font-weight="800" letter-spacing="0.8">
+          <textPath href="#topArc" startOffset="50%" text-anchor="middle">
+            K.S. GROUP OF INSTITUTIONS
+          </textPath>
+        </text>
+
+        <!-- Curved Bottom Ring Text -->
+        <text fill="#f7d560" font-family="Montserrat, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">
+          <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">
+            BANGALORE
+          </textPath>
+        </text>
+
+        <!-- Emblem Center Graphics: Graduation Cap, Book, Lamp, Laurel Wreath -->
+        <!-- Graduation Cap (Left) -->
+        <polygon points="55,78 73,70 91,78 73,86" fill="#232968" stroke="#f7d560" stroke-width="1"/>
+        <rect x="65" y="82" width="16" height="6" fill="#232968"/>
+        <line x1="88" y1="79" x2="88" y2="90" stroke="#d4af37" stroke-width="1.5"/>
+
+        <!-- Open Book (Right) -->
+        <path d="M 105,74 Q 116,71 123,75 Q 130,71 141,74 L 141,89 Q 130,86 123,90 Q 116,86 105,89 Z" fill="#fff8dc" stroke="#232968" stroke-width="1.5"/>
+        <line x1="123" y1="75" x2="123" y2="90" stroke="#232968" stroke-width="1.2"/>
+
+        <!-- Traditional Lamp / Jyoti (Bottom Center) -->
+        <path d="M 100,93 Q 105,101 100,106 Q 95,101 100,93 Z" fill="#ff9900"/>
+        <ellipse cx="100" cy="111" rx="14" ry="4" fill="#d4af37" stroke="#7a6012" stroke-width="1"/>
+        <rect x="97" y="115" width="6" height="9" fill="#d4af37"/>
+        <ellipse cx="100" cy="125" rx="11" ry="3" fill="#d4af37"/>
+
+        <!-- Golden Laurel Wreath -->
+        <path d="M 55,95 Q 52,128 92,138" fill="none" stroke="#f7d560" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M 145,95 Q 148,128 108,138" fill="none" stroke="#f7d560" stroke-width="3.5" stroke-linecap="round"/>
+      </svg>
+
+      <!-- KSSEM Rectangular Badge -->
+      <div class="kssem-box">
+        <div class="kssem-title">KSSEM</div>
+        <div class="kssem-sub">K S SCHOOL OF ENGINEERING AND MANAGEMENT</div>
+      </div>
+    </div>
+
+    <!-- Center / Right Institutional Details -->
+    <div class="header-content">
+      <div class="trust-name">
+        Kammavari Sangham (R) 1952, K. S. Group of Institutions
+      </div>
+
+      <h1 class="college-name">
+        K. S. SCHOOL OF ENGINEERING &amp; MANAGEMENT
+      </h1>
+
+      <div class="contact-row">
+        <span>
+          <svg class="icon-pin" viewBox="0 0 24 24">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+          </svg>
+          No.15, Mallasandra, Off. Kanakapura Road, Bengaluru-560109,
+        </span>
+        <span>
+          <svg class="icon-phone" viewBox="0 0 24 24">
+            <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+          </svg>
+          +919900710055
+        </span>
+      </div>
+
+      <div class="affiliation-text">
+        Affiliated to VTU, Belagavi &amp; Approved by AICTE, New Delhi
+      </div>
+
+      <div class="accreditation-text">
+        Accredited by NAAC &amp; NBA (CSE, ECE, ME &amp; CV)
+      </div>
+    </div>
+  </header>
+
+</body>
+</html>
